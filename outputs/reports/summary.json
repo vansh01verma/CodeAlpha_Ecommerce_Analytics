@@ -1,0 +1,12 @@
+{
+    "total_products": 40,
+    "average_price_gbp": 34.96,
+    "median_price_gbp": 34.08,
+    "minimum_price_gbp": 12.84,
+    "maximum_price_gbp": 57.25,
+    "average_rating": 3.05,
+    "in_stock_products": 40,
+    "out_of_stock_products": 0,
+    "missing_values_after_cleaning": 0,
+    "in_stock_percentage": 100.0
+}
