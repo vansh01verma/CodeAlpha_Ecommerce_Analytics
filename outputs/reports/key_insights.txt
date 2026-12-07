@@ -1,0 +1,13 @@
+E-COMMERCE DATA ANALYSIS
+=======================
+
+- Total products analyzed: 40
+- Average price: £34.96
+- Median price: £34.08
+- Average rating: 3.05/5
+- In-stock products: 100.0%
+- Minimum price: £12.84
+- Maximum price: £57.25
+
+Source: Books to Scrape demo catalogue.
+These are product catalogue findings, not actual sales data.
